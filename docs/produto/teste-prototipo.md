@@ -1,0 +1,154 @@
+# Teste do protótipo com usuários
+
+> Entrega do checkpoint 03: **telas testadas com 2 ou mais usuários**. Continua o [discovery](discovery.md#plano-de-teste-com-o-protótipo-checkpoint-03).
+>
+> **Quem preenche o quê.** O agente preparou o roteiro e os modelos de registro, seguindo o fluxo que o protótipo já tem. As sessões, as observações, as falas e os números são **do POD** (regra "Evidência de discovery é humana" do [AGENTS.md](../../AGENTS.md)). Até o POD registrar as sessões, os campos de resultado ficam vazios.
+
+## Status
+
+| Etapa | Status |
+|---|---|
+| Roteiro e modelos de registro | ✅ Preparado |
+| Sessão com participante T1 | ⚪ Aguarda registro do POD |
+| Sessão com participante T2 | ⚪ Aguarda registro do POD |
+| Síntese e atualização de P1, P2 e P4 no [discovery.md](discovery.md) | ⚪ Depois dos registros |
+
+## 1. O que o teste precisa responder
+
+| # | Pergunta | Premissa | Sinal de validação | Sinal de invalidação |
+|---|---|---|---|---|
+| Q1 | A pessoa consegue descrever um processo nas telas do *Novo com IA* sem ajuda? | P1 | Conclui o formulário; a descrição tem ≥ 3 etapas e cita ao menos um responsável ou sistema | Abandona, pede ajuda mais de uma vez ou escreve menos de 3 etapas |
+| Q2 | Diante de um BPMN "gerado pela IA", ela edita ou refaz? | P2 | Mantém a maior parte dos elementos e ajusta o que discorda | Apaga a maior parte ou diz que preferiria desenhar do zero |
+| Q3 | Ela entende onde ficam o responsável e o sistema de cada etapa? | P4 | Preenche o sistema em ≥ 3 atividades e entende que o responsável é a raia, sem ajuda | Não encontra onde preencher ou acha que não serve para nada |
+| Q4 | Quanto tempo leva hoje para mapear um processo? | Meta do PRD | Resposta com número e fonte (ex.: "2 dias, o último foi o de compras") | Sem resposta: a meta continua como hipótese |
+| Q5 | O que dói mais: documentar o processo ou acompanhar a execução? | Risco do MoSCoW | Documentação pesa igual ou mais | Execução pesa claramente mais: revisar o MoSCoW |
+
+## 2. Formato: o fluxo do próprio protótipo
+
+O teste usa o protótipo exatamente como ele está, sem preparação especial:
+
+1. **Novo com IA:** a pessoa preenche as etapas Básico → Material → Estratégia → Revisão e clica em **Gerar Processo**.
+2. A tela de geração simula a IA ("Analisando requisitos...", "Finalizando modelo BPMN...").
+3. **Modelagem:** abre o processo de exemplo **Solicitação de Crédito Imobiliário**. São 10 elementos (início, 7 atividades, 1 decisão e fim) em 3 raias: Cliente, Analista de Crédito e Sistema de Crédito. O campo *Sistema* já vem preenchido em 2 atividades.
+
+**Limitação importante:** a IA não está ligada, então o diagrama da Modelagem **não corresponde ao que a pessoa descreveu**. Por isso:
+
+- Na tarefa 2, apresente o diagrama de forma honesta: *"Este é um exemplo de processo que a IA gerou."* Não diga que ele foi gerado a partir do texto da pessoa.
+- **O que isso valida:** a usabilidade das telas (Q1 e Q3) e a reação a um rascunho feito por IA (Q2, em parte).
+- **O que isso não valida:** se a IA gera um BPMN fiel à descrição. Isso fica para o eval (`/evals/`) e para um novo teste quando a US-02 estiver pronta.
+
+## 3. Participantes
+
+- **Mínimo:** 2 pessoas. **Ideal:** 3 a 5.
+- **Prioridade:** quem já foi ouvido no discovery (E2–E5), porque já temos o contexto.
+- **Evitar:** pessoas do próprio POD ou que já viram o protótipo.
+
+| # | Perfil | Já participou? (E1–E5) | Data | Formato (presencial/remoto) | Facilitador | Observador |
+|---|---|---|---|---|---|---|
+| T1 | | | | | | |
+| T2 | | | | | | |
+| T3 *(opcional)* | | | | | | |
+
+> Nomes omitidos, como no discovery. Use só o código T1, T2...
+
+## 4. Preparação (antes de cada sessão)
+
+1. Rode o protótipo: no repositório `sistema-fundamenta-front`, `npm install` e `npm run dev`. Abra `http://localhost:3000`.
+2. Garanta que a Modelagem mostra o exemplo original. Se alguém salvou um diagrama antes, abra `/modelagem` e use **Restaurar exemplo** no menu do cabeçalho.
+3. Feche abas e notificações. Deixe o cronômetro e o [modelo de registro](#7-registro-por-participante) abertos.
+4. Peça o consentimento (seção 5) antes de começar.
+5. **Ao final de cada sessão**, baixe o diagrama editado em *Modelagem › Baixar .bpmn*, guarde como `T<n>-final.bpmn` e depois use **Restaurar exemplo** de novo. O arquivo baixado é a evidência de Q2.
+
+## 5. Consentimento (falar antes de começar)
+
+> "Estamos testando um protótipo, não você. Não existe resposta errada: se algo for confuso, a culpa é do protótipo. Vou pedir que você pense em voz alta enquanto usa. Posso anotar o que você disser e fazer uma gravação da tela? Seu nome não vai aparecer em nenhum documento. Você pode parar quando quiser."
+
+- [ ] Concordou com anotações
+- [ ] Concordou com gravação da tela *(opcional)*
+
+## 6. Roteiro da sessão (35 min)
+
+**0. Abertura (3 min).** Consentimento. "Você vai usar uma ferramenta que transforma a descrição de um processo em um diagrama. Vou te dar algumas tarefas."
+
+**1. Contexto rápido (5 min)** *(responde Q4 e Q5; perguntas sobre fatos passados)*
+- "Pense na última vez que alguém documentou um processo onde você trabalha. Qual processo? Quanto tempo levou, do levantamento ao documento final?"
+- "Hoje, o que te dá mais trabalho: saber **como** o processo deve ser feito ou saber **em que etapa** está cada pedido?"
+
+**2. Tarefa 1: descrever um processo (8 min)** *(Q1, telas Novo com IA)*
+- Fala: *"Cadastre, usando a opção Novo com IA, um processo que você conhece bem no seu trabalho. Faça como faria de verdade."*
+- Iniciar o cronômetro no clique em *Novo com IA*. Pará-lo no clique em **Gerar Processo**.
+- Não ajude. Se a pessoa travar por mais de 1 minuto, pergunte "O que você esperava ver aqui?" e anote como ajuda.
+- Guarde o texto que a pessoa escreveu (foto ou cópia), porque ele vira caso de teste do eval.
+
+**3. Tarefa 2: revisar o diagrama (8 min)** *(Q2, tela Modelagem)*
+- A tela abre o exemplo de crédito imobiliário.
+- Fala: *"Este é um exemplo de processo que a IA gerou. Imagine que ele é da sua empresa: ajuste o que você mudaria."*
+- Observe: ela edita (renomeia, move, cria, apaga) ou diz que faria do zero? Ela usa a validação e as sugestões da IA?
+- Ao final: *"De 1 a 5, quanto deste diagrama você aproveitaria?"* e *"Se a IA gerasse o seu processo assim, você editaria ou desenharia de novo?"*
+
+**4. Tarefa 3: responsáveis e sistemas (6 min)** *(Q3, painel de propriedades)*
+- Fala: *"Indique quem faz cada etapa e em qual sistema ela acontece."*
+- Como funciona no protótipo: o **responsável é a raia** onde a atividade está (o painel mostra "Responsável (raia)", mas não deixa editar). Para trocar o responsável, a pessoa precisa mover a atividade ou criar uma raia. O **sistema** é um campo de texto no painel (seção *Execução*). Ele já vem preenchido em *Analisar documentação* e *Consultar score de crédito*.
+- Conte, **na hora**, em quantas atividades ela preencheu o sistema e se ela entendeu que o responsável vem da raia. O campo *Sistema* fica só na memória da página: ele não vai para o `.bpmn` baixado e se perde ao recarregar.
+- Observe também se ela procura um campo "Responsável" para digitar. Isso é um sinal para a US-05.
+
+**5. Fechamento (3 min)**
+- "O que foi mais útil? O que mais te atrapalhou?"
+- "Se isso existisse no seu trabalho, o que faria você usar? O que te impediria?"
+
+**6. Explicação final (2 min).** "A IA ainda não está ligada: o diagrama foi um exemplo fixo, não veio da sua descrição. Queríamos ver como você usa as telas e reage a um rascunho. Obrigado!"
+
+## 7. Registro por participante
+
+> Copie o bloco abaixo para cada participante (T1, T2...) e preencha **durante** a sessão. Registre o que a pessoa fez e disse, não a sua interpretação. Use aspas só para falas literais.
+
+```markdown
+### T<n>: <perfil>
+
+- **Data / formato / facilitador:**
+- **Consentimento:** anotações [ ] · gravação [ ]
+
+**Contexto (Q4, Q5)**
+- Último processo documentado e tempo gasto:
+- Documentação × acompanhamento da execução:
+
+**Tarefa 1: descrever (Q1)**
+- Processo escolhido:
+- Concluiu? sim / não · Tempo: __ min · Ajudas: __
+- Nº de etapas na descrição: __ · Citou responsável ou sistema? sim / não
+- Onde travou:
+
+**Tarefa 2: revisar (Q2)**
+- Elementos do exemplo mantidos: __ de 10 · Apagados: __ · Criados: __ · Renomeados: __
+- Usou a validação ou as sugestões da IA? sim / não
+- Nota de aproveitamento (1–5): __ · Editaria ou refaria?
+- Arquivo final salvo como: `T<n>-final.bpmn`
+
+**Tarefa 3: vincular (Q3)**
+- Atividades com sistema preenchido: __ · Entendeu que o responsável é a raia? sim / não · Ajudas: __
+- Procurou um campo "Responsável" para digitar? sim / não
+
+**Falas marcantes**
+> "..."
+
+**Observações do facilitador**
+-
+```
+
+## 8. Síntese *(preencher depois dos registros)*
+
+| Pergunta | T1 | T2 | T3 | Resultado |
+|---|---|---|---|---|
+| Q1 descreve sem ajuda (P1) | | | | |
+| Q2 edita em vez de refazer (P2) | | | | |
+| Q3 vincula sem ajuda (P4) | | | | |
+| Q4 tempo atual de mapeamento | | | | |
+| Q5 documentação × execução | | | | |
+
+**Problemas de usabilidade encontrados**
+
+| # | Tela | Problema | Quantos participantes | Gravidade (alta/média/baixa) | O que muda |
+|---|---|---|---|---|---|
+| | | | | | |
+
+**O que muda no produto:** *(MoSCoW, histórias e metas do PRD afetadas)*
