@@ -30,6 +30,7 @@ Entregar o checkpoint 03 conforme o [README](../../README.md#checkpoints): **tel
 7. **Registrou uma avaliação simulada** que o POD trouxe de outra sessão com o agente: um teste por automação no navegador, com persona fictícia, da etapa *Material de Apoio* e do *Assistente*. Conferiu no código do front as falhas de resumo fixo por tipo de arquivo (`mocks/anexos.ts`) e do botão de anexo sem ação (`ChatComposer`). Apontou que o cenário (recomendar uma compra) está fora do escopo do produto, o que explica a falha "gerou BPMN em vez de recomendação".
 8. **Leu os slides 69 a 73 e 81 da Aula 01** no Classroom e comparou com o GitHub. Achou uma lacuna: as telas do protótipo estavam só no repositório do front, e o slide 69 diz que o que não está no Git não conta.
 9. **Gerou as telas HTML em `/prototype/html/`** por exportação estática do Next.js (`output: "export"`), numa cópia do front, sem alterá-lo. O Turbopack recusou o `node_modules` ligado por *junction*, e o build saiu com `--webpack`. Abriu *Novo com IA* e *Modelagem* num servidor local e confirmou que as duas telas carregam, inclusive o editor BPMN.
+10. **Corrigiu no front, na branch `fix/tokens-de-cor-e-anexo`,** dois achados deste ciclo: (a) a dívida do ADR-0001, criando 22 tokens em `colors.ts` com os mesmos valores, sem mudança visual, e trocando todos os hexadecimais fora de `src/styles/` (agora são zero); (b) o problema #5 da avaliação simulada, desabilitando os botões de anexo e de voz do Assistente, que não tinham ação, com o aviso "em breve". `tsc`, `eslint` e `next build` passaram sem erros. As telas em `/prototype/html/` continuam sendo as do commit `281cbc8`.
 
 ## Onde o agente errou
 
@@ -71,10 +72,12 @@ Entregar o checkpoint 03 conforme o [README](../../README.md#checkpoints): **tel
 
 ## Pendências para fechar o checkpoint
 
-- [ ] Ler as instruções da atividade "Checkpoint 03" no Classroom e conferir se pedem algo além do README
+- [x] Ler as entregas do checkpoint 03 nos slides da Aula 01 (Classroom) e comparar com o GitHub
+- [x] Telas HTML em `/prototype/html/`
 - [ ] Fazer as sessões de teste com pelo menos 2 participantes ([roteiro](../produto/teste-prototipo.md))
 - [ ] Preencher a síntese e atualizar P1, P2 e P4 no [discovery.md](../produto/discovery.md)
 - [ ] Revisão do ADR-0001 pelo Tech Lead (status `proposta` → `aceita`)
 - [ ] Completar este diário: intervenções do POD e resultado do teste
 - [ ] PR revisado, merge e tag `checkpoint-03`
+- [ ] Revisar e integrar a branch `fix/tokens-de-cor-e-anexo` do front (dívida de cores do ADR-0001 e botões sem ação do Assistente)
 - [ ] Herdada do checkpoint 02: decidir sobre RACI/SIPOC *(a tag `checkpoint-02` já existe no GitHub)*
