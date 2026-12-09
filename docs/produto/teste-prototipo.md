@@ -12,6 +12,7 @@
 | Sessão com participante T1 | ⚪ Aguarda registro do POD |
 | Sessão com participante T2 | ⚪ Aguarda registro do POD |
 | Síntese e atualização de P1, P2 e P4 no [discovery.md](discovery.md) | ⚪ Depois dos registros |
+| Avaliação simulada pelo agente (complementar, sem usuários) | ✅ [avaliacao-simulada-material.md](avaliacao-simulada-material.md) |
 
 ## 1. O que o teste precisa responder
 

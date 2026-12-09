@@ -1,0 +1,4 @@
+:HL["/_next/static/css/335c795d9e846543.css","style"]
+:HL["/_next/static/css/adc4199aeeac11fd.css","style"]
+:HL["/_next/static/css/b6e525c9b42b224b.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"modelagem","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"zbkh40HHIABs9Jwqs1VRN"}

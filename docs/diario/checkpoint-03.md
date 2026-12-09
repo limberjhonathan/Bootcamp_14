@@ -6,14 +6,16 @@
 
 Entregar o checkpoint 03 conforme o [README](../../README.md#checkpoints): **telas testadas com 2 ou mais usuários, ADR do design system e diário #1**.
 
-> As instruções da atividade "Checkpoint 03" no Classroom **não foram lidas** neste ciclo. A lista de entregas vem do README, que reproduz o slide 72 da Aula 01.
+> **Fonte:** slides 69 a 73 e 81 da Aula 01 (PDF no Classroom), lidos em 2026-12-09. O slide 72 pede: "Telas HTML testadas com 2 ou mais usuários, design system escolhido (ADR) e diário #1". O slide 70 define `/prototype/` como "Telas HTML do protótipo", e o slide 69 diz que o que não estiver no Git não existe para o checkpoint.
 
 ## Resultado
 
 | Entrega | Artefato | Status |
 |---|---|---|
+| Telas HTML do protótipo | [prototype/html/](../../prototype/html/) | ✅ 16 telas estáticas exportadas do front (commit `281cbc8`) |
 | ADR do design system | [0001-design-system-mui.md](../adr/0001-design-system-mui.md) | 🟡 Proposta, aguarda revisão do Tech Lead |
 | Material do teste com usuários | [teste-prototipo.md](../produto/teste-prototipo.md) | ✅ Preparado, seguindo o fluxo do front |
+| Avaliação simulada pelo agente (Material de Apoio e Assistente) | [avaliacao-simulada-material.md](../produto/avaliacao-simulada-material.md) | ✅ Registrada; **não substitui** o teste com usuários |
 | Telas testadas com 2 ou mais usuários | [teste-prototipo.md › Registro](../produto/teste-prototipo.md#7-registro-por-participante) | ⚪ Sessões a cargo do POD |
 | Diário #1 | Este arquivo | 🟡 Parte do agente feita; falta a parte do teste |
 
@@ -25,6 +27,9 @@ Entregar o checkpoint 03 conforme o [README](../../README.md#checkpoints): **tel
 4. **Propôs um teste "Mágico de Oz" com um BPMN de reembolso** (feito a partir do relato do E3) salvo no navegador antes da sessão. O POD orientou a seguir o fluxo que o front já tem, e o agente **descartou** o arquivo de reembolso.
 5. **Alinhou o roteiro ao fluxo do front:** *Novo com IA* → geração simulada → *Modelagem* com o exemplo "Solicitação de Crédito Imobiliário" (10 elementos, 3 raias). Como o exemplo não corresponde ao que a pessoa descreve, o roteiro o apresenta como "um exemplo que a IA gerou", sem fingir que veio do texto dela.
 6. **Escreveu o roteiro de 35 min** com 5 perguntas de pesquisa ligadas às premissas P1, P2 e P4, ao tempo atual de mapeamento e ao risco do MoSCoW (documentação × execução). Incluiu também a preparação, o consentimento, a explicação final ao participante, um modelo de registro e uma tabela de síntese, tudo vazio.
+7. **Registrou uma avaliação simulada** que o POD trouxe de outra sessão com o agente: um teste por automação no navegador, com persona fictícia, da etapa *Material de Apoio* e do *Assistente*. Conferiu no código do front as falhas de resumo fixo por tipo de arquivo (`mocks/anexos.ts`) e do botão de anexo sem ação (`ChatComposer`). Apontou que o cenário (recomendar uma compra) está fora do escopo do produto, o que explica a falha "gerou BPMN em vez de recomendação".
+8. **Leu os slides 69 a 73 e 81 da Aula 01** no Classroom e comparou com o GitHub. Achou uma lacuna: as telas do protótipo estavam só no repositório do front, e o slide 69 diz que o que não está no Git não conta.
+9. **Gerou as telas HTML em `/prototype/html/`** por exportação estática do Next.js (`output: "export"`), numa cópia do front, sem alterá-lo. O Turbopack recusou o `node_modules` ligado por *junction*, e o build saiu com `--webpack`. Abriu *Novo com IA* e *Modelagem* num servidor local e confirmou que as duas telas carregam, inclusive o editor BPMN.
 
 ## Onde o agente errou
 
@@ -35,6 +40,7 @@ Entregar o checkpoint 03 conforme o [README](../../README.md#checkpoints): **tel
 | 3 | O discovery (checkpoint 02) dizia que as etapas do *Novo com IA* eram "Básico → Estratégia → Material", mas o código usa **Básico → Material → Estratégia** | Leitura de `NovoComIaForm` | Corrigido no [discovery.md](../produto/discovery.md) |
 | 4 | **Fez commit e push** de uma branch por conta própria, entendendo "cubra tudo" como permissão para commitar | O POD: "não é para fazer" | Branch remota apagada, commit desfeito e alterações mantidas sem commit; regra salva na memória do agente: commit/push/PR só com pedido explícito |
 | 5 | Preparou um BPMN de reembolso à parte em vez de usar o fluxo que o protótipo já tem | O POD: "os testes foram assim como no front" | Roteiro refeito com o exemplo da Modelagem; arquivo de reembolso removido |
+| 6 | Disse ao POD que a tag `checkpoint-02` faltava, sem conferir o GitHub; ela já existia | O próprio agente, ao listar as tags remotas | Corrigido na lista de pendências |
 
 ## Onde o POD interveio
 
@@ -71,4 +77,4 @@ Entregar o checkpoint 03 conforme o [README](../../README.md#checkpoints): **tel
 - [ ] Revisão do ADR-0001 pelo Tech Lead (status `proposta` → `aceita`)
 - [ ] Completar este diário: intervenções do POD e resultado do teste
 - [ ] PR revisado, merge e tag `checkpoint-03`
-- [ ] Herdadas do checkpoint 02: ler a atividade "Checkpoint" no Classroom; tag `checkpoint-02`; decidir sobre RACI/SIPOC
+- [ ] Herdada do checkpoint 02: decidir sobre RACI/SIPOC *(a tag `checkpoint-02` já existe no GitHub)*

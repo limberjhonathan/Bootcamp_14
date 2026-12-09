@@ -184,7 +184,7 @@ O protótipo já mostra a visão completa do produto (14 telas). O MVP constrói
 | [`/docs/diario/`](docs/diario/) | Diário agêntico, um arquivo por checkpoint |
 | [`/docs/pitch/`](docs/pitch/) | Material do pitch e roteiro da demo |
 | [`/architecture/`](architecture/) | Modelo LikeC4 (C1 e C2) |
-| [`/prototype/`](prototype/) | Link do protótipo e material de teste com usuários |
+| [`/prototype/`](prototype/) | Telas HTML do protótipo (exportação estática do front) |
 | [`/evals/`](evals/) | Casos de avaliação da IA e script da taxa de acerto |
 | [`/src/`](src/) | Código do MVP |
 | [`/.github/`](.github/) | CI com testes e eval |
