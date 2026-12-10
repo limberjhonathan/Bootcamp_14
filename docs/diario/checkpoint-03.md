@@ -16,7 +16,7 @@ Entregar o checkpoint 03 conforme o [README](../../README.md#checkpoints): **tel
 | ADR do design system | [0001-design-system-mui.md](../adr/0001-design-system-mui.md) | 🟡 Proposta, aguarda revisão do Tech Lead |
 | Material do teste com usuários | [teste-prototipo.md](../produto/teste-prototipo.md) e [teste-prototipo-curto.md](../produto/teste-prototipo-curto.md) | ✅ Roteiro completo (35 min) e curto (15 min), seguindo o fluxo do front |
 | Avaliação simulada pelo agente (Material de Apoio e Assistente) | [avaliacao-simulada-material.md](../produto/avaliacao-simulada-material.md) | ✅ Registrada; **não substitui** o teste com usuários |
-| Telas testadas com 2 ou mais usuários | [teste-prototipo.md › Registro](../produto/teste-prototipo.md#7-registro-por-participante) | ❌ **Não realizado** até 2026-12-09 |
+| Telas testadas com 2 ou mais usuários | [teste-prototipo.md › Registro](../produto/teste-prototipo.md#7-registro-por-participante) | 🟡 **1 de 2** sessões: T1 em 2026-12-02; falta a T2 |
 | Diário #1 | Este arquivo | 🟡 Parte do agente feita; falta a parte do teste |
 
 ## O que o agente fez
@@ -52,7 +52,8 @@ Entregar o checkpoint 03 conforme o [README](../../README.md#checkpoints): **tel
 - **Pediu para marcar tudo como feito.** O agente não preencheu resultados de sessão sem os registros do POD (regra "Evidência de discovery é humana").
 - **Trouxe relatos de duas sessões** (Qualidade e RH/DP). O agente comparou os relatos com o protótipo e encontrou inconsistências: datas no futuro (10 e 11/12 em 09/12), diagramas "gerados" a partir da descrição (o protótipo sempre mostra o exemplo fixo) e um número de tarefas diferente do exemplo. O POD reconheceu as inconsistências e confirmou que os registros eram **cenários simulados, sem participantes reais**. Nada disso foi registrado como evidência. Só as hipóteses H1 a H4 entraram no roteiro, marcadas como não validadas.
 - **Escreveu o roteiro curto de 15 min** com ficha individual, fiel ao comportamento do protótipo. O agente acrescentou a explicação final ao participante e a ligação com as hipóteses H1 a H4.
-- *(POD: registre aqui as sessões reais e outras decisões.)*
+- **Trouxe o registro da sessão T1** (assistente administrativa de um escritório de contabilidade), feita com o roteiro curto. O registro chegou com a data 12/12/2026, três dias depois de hoje. Como esse foi o sinal que revelou os cenários simulados, o agente não registrou nada e pediu confirmação. O POD corrigiu a data para **02/12/2026**. O agente transcreveu a ficha para o [teste-prototipo.md](../produto/teste-prototipo.md#t1-assistente-administrativa-escritório-de-contabilidade) sem acrescentar dados. A sessão foi feita antes de 09/12, mas só foi informada ao agente nesse dia, por isso a versão anterior deste diário dizia que nenhuma sessão tinha sido feita.
+- *(POD: registre aqui a sessão T2 e outras decisões.)*
 
 ## Decisões tomadas
 
@@ -66,20 +67,21 @@ Entregar o checkpoint 03 conforme o [README](../../README.md#checkpoints): **tel
 
 ## Resultado do teste *(preencher pelo POD após as sessões)*
 
-> **Situação em 2026-12-09:** nenhuma sessão com usuário real foi realizada. Os campos abaixo continuam vazios.
+> **Situação em 2026-12-09:** 1 sessão realizada (T1, 2026-12-02). Os indícios abaixo valem para **n=1** e não validam nada. Os resultados fecham depois da T2.
 
-- Participantes: __
-- P1: __ · P2: __ · P4: __
-- Tempo atual de mapeamento relatado: __
-- Documentação × execução: __
-- Problemas de usabilidade de maior gravidade: __
-- Mudanças no produto: __
+- Participantes: T1 (assistente administrativa, contabilidade, fora do discovery) · T2: __
+- P1: T1 preencheu quase sozinha (1 ajuda) · P2: T1 deu nota 2/5 e não reconheceu o exemplo · P4: T1 preencheu o Sistema, mas não entendeu o Responsável/raia
+- Tempo atual de mapeamento relatado: T1 não documenta (fica na memória)
+- Documentação × execução: T1 respondeu documentação
+- Indícios nas hipóteses: H1 apareceu ("Eu escrevi uma coisa e apareceu outra.") · H2 apareceu (Gatilho; Responsável/raia) · H3 sem dado · H4 não avaliada (não anexou)
+- Problemas de usabilidade de maior gravidade: __ *(depois da T2)*
+- Mudanças no produto: __ *(depois da T2)*
 
 ## Pendências para fechar o checkpoint
 
 - [x] Ler as entregas do checkpoint 03 nos slides da Aula 01 (Classroom) e comparar com o GitHub
 - [x] Telas HTML em `/prototype/html/`
-- [ ] Fazer as sessões de teste com pelo menos 2 participantes ([roteiro](../produto/teste-prototipo.md))
+- [ ] Fazer as sessões de teste com pelo menos 2 participantes ([roteiro](../produto/teste-prototipo.md)): T1 ✅ (2026-12-02) · T2 ⏳
 - [ ] Preencher a síntese e atualizar P1, P2 e P4 no [discovery.md](../produto/discovery.md)
 - [ ] Revisão do ADR-0001 pelo Tech Lead (status `proposta` → `aceita`)
 - [ ] Completar este diário: intervenções do POD e resultado do teste

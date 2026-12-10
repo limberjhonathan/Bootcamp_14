@@ -10,7 +10,7 @@
 |---|---|
 | Roteiro e modelos de registro | ✅ Preparado |
 | Roteiro curto (15 min) com ficha individual | ✅ [teste-prototipo-curto.md](teste-prototipo-curto.md), preparado pelo POD |
-| Sessão com participante T1 | ❌ Não realizada (situação em 2026-12-09) |
+| Sessão com participante T1 | ✅ Realizada em 2026-12-02, roteiro curto ([registro](#t1-assistente-administrativa-escritório-de-contabilidade)) |
 | Sessão com participante T2 | ❌ Não realizada (situação em 2026-12-09) |
 | Síntese e atualização de P1, P2 e P4 no [discovery.md](discovery.md) | ⚪ Depois dos registros |
 | Avaliação simulada pelo agente (complementar, sem usuários) | ✅ [avaliacao-simulada-material.md](avaliacao-simulada-material.md) |
@@ -148,15 +148,61 @@ O teste usa o protótipo exatamente como ele está, sem preparação especial:
 -
 ```
 
+### T1: assistente administrativa, escritório de contabilidade
+
+> Registro feito pelo POD com a [ficha do roteiro curto](teste-prototipo-curto.md#ficha-de-registro-individual) e passado ao agente em 2026-12-09. O agente só transcreveu e organizou o texto, sem acrescentar dados.
+
+- **Participou do discovery:** não
+- **Data:** 2026-12-02
+- **Formato:** remoto (Meet), com a tela compartilhada. **O facilitador operava a tela** seguindo as instruções da participante.
+
+**Tarefa 1: Novo com IA**
+- **Preencheu sozinha?** Quase toda: precisou de 1 orientação.
+- **Processo escolhido:** "Fechamento mensal de clientes".
+- **Descrição:** 4 etapas; citou o sistema Domínio.
+- **Dificuldades:**
+  - Perguntou se o campo **Gatilho** era o que dava início ao processo *(H2)*.
+  - Na etapa **Material de Apoio**, procurou a opção de anexar por cerca de 40 s até perguntar onde clicar.
+- **Anexos:** não anexou nenhum arquivo, então a H4 **não foi avaliada**.
+
+**Tarefa 2: Modelagem**
+- **Compreendeu o diagrama?** Não reconheceu o processo. Sobre a raia "Analista de Crédito", disse que parecia coisa de banco, sem relação com o trabalho dela. Riu da situação *(H1)*.
+- **Ajustes:**
+  - Renomeou uma tarefa.
+  - Tentou excluir uma raia e desistiu no meio.
+  - Teve dificuldade com outras alterações.
+- **Nota de aproveitamento:** 2/5.
+- **Responsável e raia:** não entendeu a relação. Tentou editar duas vezes pelo campo "Responsável (raia)" *(H2)*.
+- **Campo Sistema:** entendeu para que serve e preencheu "Domínio" em uma atividade.
+- **Sentiu falta de:** arrastar as caixas para pôr as atividades na ordem que quer.
+
+**Perguntas finais**
+- **Tempo atual para documentar processos:** não informado. Ela não costuma documentar: os processos ficam na memória de quem executa.
+- **Maior dificuldade:** a documentação.
+- **Principal ponto positivo:** o passo a passo inicial é simples e fácil de seguir.
+- **Principal ponto de melhoria:** esperava ver no diagrama exatamente o processo que descreveu.
+
+**Fala marcante**
+> "Eu escrevi uma coisa e apareceu outra."
+
+**Observações do avaliador**
+- Estranhou o diagrama de crédito e riu *(H1)*.
+- Ficou cerca de 10 s parada na tela de revisão antes de avançar.
+- Não anexou arquivo, então a H4 não foi avaliada.
+
+**Status da sessão:** realizada.
+
 ## 8. Síntese *(preencher depois dos registros)*
 
 | Pergunta | T1 | T2 | T3 | Resultado |
 |---|---|---|---|---|
-| Q1 descreve sem ajuda (P1) | | | | |
-| Q2 edita em vez de refazer (P2) | | | | |
-| Q3 vincula sem ajuda (P4) | | | | |
-| Q4 tempo atual de mapeamento | | | | |
-| Q5 documentação × execução | | | | |
+| Q1 descreve sem ajuda (P1) | Quase: 1 ajuda; dúvida no Gatilho; travou ~40 s no anexo | | | |
+| Q2 edita em vez de refazer (P2) | Renomeou 1 tarefa e desistiu de excluir uma raia; nota 2/5; não reconheceu o exemplo | | | |
+| Q3 vincula sem ajuda (P4) | Sistema: sim (Domínio). Responsável/raia: não entendeu | | | |
+| Q4 tempo atual de mapeamento | Não documenta (fica na memória) | | | |
+| Q5 documentação × execução | Documentação | | | |
+
+> A coluna "Resultado" só será preenchida depois da T2. Com uma sessão só, nada está validado.
 
 **Problemas de usabilidade encontrados**
 
