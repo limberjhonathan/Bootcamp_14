@@ -9,8 +9,8 @@
 | Etapa | Status |
 |---|---|
 | Roteiro e modelos de registro | ✅ Preparado |
-| Sessão com participante T1 | ⚪ Aguarda registro do POD |
-| Sessão com participante T2 | ⚪ Aguarda registro do POD |
+| Sessão com participante T1 | ❌ Não realizada (situação em 2026-12-09) |
+| Sessão com participante T2 | ❌ Não realizada (situação em 2026-12-09) |
 | Síntese e atualização de P1, P2 e P4 no [discovery.md](discovery.md) | ⚪ Depois dos registros |
 | Avaliação simulada pelo agente (complementar, sem usuários) | ✅ [avaliacao-simulada-material.md](avaliacao-simulada-material.md) |
 
@@ -37,6 +37,17 @@ O teste usa o protótipo exatamente como ele está, sem preparação especial:
 - Na tarefa 2, apresente o diagrama de forma honesta: *"Este é um exemplo de processo que a IA gerou."* Não diga que ele foi gerado a partir do texto da pessoa.
 - **O que isso valida:** a usabilidade das telas (Q1 e Q3) e a reação a um rascunho feito por IA (Q2, em parte).
 - **O que isso não valida:** se a IA gera um BPMN fiel à descrição. Isso fica para o eval (`/evals/`) e para um novo teste quando a US-02 estiver pronta.
+
+### Hipóteses a observar *(não validadas)*
+
+> Vieram de cenários simulados preparados pelo POD com apoio de IA, **sem participantes reais**. Não são resultado de teste: servem só para o facilitador saber o que observar nas sessões reais.
+
+| # | Hipótese | Onde observar | Pergunta ligada |
+|---|---|---|---|
+| H1 | A pessoa espera que o diagrama da Modelagem reflita o que ela descreveu e se frustra com o exemplo fixo | Passagem de *Gerar Processo* para *Modelagem* | Q2 |
+| H2 | Os campos "Gatilho" (Estratégia), "Responsável (raia)" e "Sistema" não são autoexplicativos | Tarefas 1 e 3 | Q1, Q3 |
+| H3 | O preenchimento duplicado incomoda: sistemas citados na Estratégia não aparecem no campo *Sistema* da Modelagem | Tarefa 3 | Q3 |
+| H4 | Não fica claro quando a leitura dos anexos termina e por que o botão está bloqueado | Etapa *Material de Apoio* | Q1 |
 
 ## 3. Participantes
 

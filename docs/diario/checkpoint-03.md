@@ -16,7 +16,7 @@ Entregar o checkpoint 03 conforme o [README](../../README.md#checkpoints): **tel
 | ADR do design system | [0001-design-system-mui.md](../adr/0001-design-system-mui.md) | 🟡 Proposta, aguarda revisão do Tech Lead |
 | Material do teste com usuários | [teste-prototipo.md](../produto/teste-prototipo.md) | ✅ Preparado, seguindo o fluxo do front |
 | Avaliação simulada pelo agente (Material de Apoio e Assistente) | [avaliacao-simulada-material.md](../produto/avaliacao-simulada-material.md) | ✅ Registrada; **não substitui** o teste com usuários |
-| Telas testadas com 2 ou mais usuários | [teste-prototipo.md › Registro](../produto/teste-prototipo.md#7-registro-por-participante) | ⚪ Sessões a cargo do POD |
+| Telas testadas com 2 ou mais usuários | [teste-prototipo.md › Registro](../produto/teste-prototipo.md#7-registro-por-participante) | ❌ **Não realizado** até 2026-12-09 |
 | Diário #1 | Este arquivo | 🟡 Parte do agente feita; falta a parte do teste |
 
 ## O que o agente fez
@@ -50,7 +50,8 @@ Entregar o checkpoint 03 conforme o [README](../../README.md#checkpoints): **tel
 - **Mandou desfazer o commit e o push** feitos sem pedido (erro #4).
 - **Definiu que o teste segue o fluxo do front** (erro #5).
 - **Pediu para marcar tudo como feito.** O agente não preencheu resultados de sessão sem os registros do POD (regra "Evidência de discovery é humana").
-- *(POD: registre aqui as sessões de teste e outras decisões.)*
+- **Trouxe relatos de duas sessões** (Qualidade e RH/DP). O agente comparou os relatos com o protótipo e encontrou inconsistências: datas no futuro (10 e 11/12 em 09/12), diagramas "gerados" a partir da descrição (o protótipo sempre mostra o exemplo fixo) e um número de tarefas diferente do exemplo. O POD reconheceu as inconsistências e confirmou que os registros eram **cenários simulados, sem participantes reais**. Nada disso foi registrado como evidência. Só as hipóteses H1 a H4 entraram no roteiro, marcadas como não validadas.
+- *(POD: registre aqui as sessões reais e outras decisões.)*
 
 ## Decisões tomadas
 
@@ -60,8 +61,11 @@ Entregar o checkpoint 03 conforme o [README](../../README.md#checkpoints): **tel
 | Teste com o fluxo do próprio front (geração simulada) | Integrar o Gemini antes do teste; preparar um BPMN de reembolso | Decisão do POD. Integrar exigiria ADR de IA, C2 e a US-02 aprovada; o teste mede as telas e a reação a um rascunho, não a qualidade da IA (que fica para o eval) |
 | Apresentar o diagrama como "um exemplo que a IA gerou" | Dizer que foi gerado a partir do texto da pessoa | O exemplo é fixo; fingir o contrário distorceria Q2 |
 | Explicar a simulação ao participante no final | Não contar | Transparência com quem participa |
+| Não versionar as sessões simuladas, só as hipóteses que saíram delas | Registrar as sessões simuladas com um aviso | Perfis e reações eram inventados; mesmo com aviso, poderiam ser lidos como evidência. Decisão tomada pelo POD e pelo agente juntos |
 
 ## Resultado do teste *(preencher pelo POD após as sessões)*
+
+> **Situação em 2026-12-09:** nenhuma sessão com usuário real foi realizada. Os campos abaixo continuam vazios.
 
 - Participantes: __
 - P1: __ · P2: __ · P4: __
