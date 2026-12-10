@@ -11,7 +11,7 @@
 | Roteiro e modelos de registro | ✅ Preparado |
 | Roteiro curto (15 min) com ficha individual | ✅ [teste-prototipo-curto.md](teste-prototipo-curto.md), preparado pelo POD |
 | Sessão com participante T1 | ✅ Realizada em 2026-12-02, roteiro curto ([registro](#t1-assistente-administrativa-escritório-de-contabilidade)) |
-| Sessão com participante T2 | ❌ Não realizada (situação em 2026-12-09) |
+| Sessão com participante T2 | ✅ Realizada em 2026-12-09, por chamada; registro a partir do relato verbal do POD ([registro](#t2-desenvolvedor-colega-de-trabalho-do-pod)) |
 | Síntese e atualização de P1, P2 e P4 no [discovery.md](discovery.md) | ⚪ Depois dos registros |
 | Avaliação simulada pelo agente (complementar, sem usuários) | ✅ [avaliacao-simulada-material.md](avaliacao-simulada-material.md) |
 
@@ -192,22 +192,56 @@ O teste usa o protótipo exatamente como ele está, sem preparação especial:
 
 **Status da sessão:** realizada.
 
+### T2: desenvolvedor, colega de trabalho do POD
+
+> Relato verbal do POD ao agente em 2026-12-09, no mesmo dia da sessão, sem ficha preenchida durante o teste. O agente registrou só o que o POD contou. O que não foi informado está marcado assim.
+>
+> **Limites desta sessão:** o perfil (desenvolvedor) não é o público-alvo principal (analista ou gestor de processos), e a nota foi dada fora da escala de 1 a 5. Pese esses resultados com cuidado na síntese.
+
+- **Participou do discovery:** não
+- **Data:** 2026-12-09
+- **Formato:** remoto, por chamada
+- **Quem operava a tela:** não informado
+- **Já tinha visto o protótipo?** Não informado
+
+**Tarefa 1: Novo com IA**
+- **Processo escolhido:** não informado
+- **Material de apoio:** segundo o POD, enviar os itens no layout "levantou todos os requisitos e até mais". Não foi informado se anexou um arquivo, nem qual, então a H4 **não foi avaliada**.
+- **Dificuldades e ajudas:** não informadas
+
+**Tarefa 2: Modelagem**
+- **Reação ao diagrama de exemplo (crédito):** não informada *(H1 sem dado)*
+- **Ajustes, responsável/raia e campo Sistema:** não informados *(H2 e H3 sem dado)*
+- **Nota de aproveitamento:** disse "nota 10" e "perfeito", fora da escala de 1 a 5. Registrado como avaliação máxima.
+
+**Impressão geral (relato do POD)**
+- Disse que "sentiu firmeza no processo".
+
+**Perguntas finais:** tempo para documentar, documentação × execução, ponto positivo e ponto de melhoria não informados.
+
+**Status da sessão:** realizada.
+
 ## 8. Síntese *(preencher depois dos registros)*
 
 | Pergunta | T1 | T2 | T3 | Resultado |
 |---|---|---|---|---|
-| Q1 descreve sem ajuda (P1) | Quase: 1 ajuda; dúvida no Gatilho; travou ~40 s no anexo | | | |
-| Q2 edita em vez de refazer (P2) | Renomeou 1 tarefa e desistiu de excluir uma raia; nota 2/5; não reconheceu o exemplo | | | |
-| Q3 vincula sem ajuda (P4) | Sistema: sim (Domínio). Responsável/raia: não entendeu | | | |
-| Q4 tempo atual de mapeamento | Não documenta (fica na memória) | | | |
-| Q5 documentação × execução | Documentação | | | |
+| Q1 descreve sem ajuda (P1) | Quase: 1 ajuda; dúvida no Gatilho; travou ~40 s no anexo | Não informado; "sentiu firmeza no processo" | | Sem conclusão: só a T1 tem dado observado |
+| Q2 edita em vez de refazer (P2) | Renomeou 1 tarefa e desistiu de excluir uma raia; nota 2/5; não reconheceu o exemplo | "Nota 10", fora da escala; edições não informadas | | Divergente (2/5 × máxima); não validado |
+| Q3 vincula sem ajuda (P4) | Sistema: sim (Domínio). Responsável/raia: não entendeu | Não informado | | Sem conclusão |
+| Q4 tempo atual de mapeamento | Não documenta (fica na memória) | Não informado | | Sem número; meta de tempo continua hipótese |
+| Q5 documentação × execução | Documentação | Não informado | | 1 resposta: documentação |
 
-> A coluna "Resultado" só será preenchida depois da T2. Com uma sessão só, nada está validado.
+> **Leitura:** 2 sessões realizadas, cumprindo o mínimo do checkpoint. Só a T1 tem observação detalhada; a T2 foi registrada a partir de um relato verbal resumido, com outro perfil (desenvolvedor). Nenhuma premissa (P1, P2, P4) está validada. O sinal mais forte é a H1 na T1 ("Eu escrevi uma coisa e apareceu outra.").
 
-**Problemas de usabilidade encontrados**
+**Problemas de usabilidade encontrados (T1 e T2)**
 
-| # | Tela | Problema | Quantos participantes | Gravidade (alta/média/baixa) | O que muda |
+| # | Tela | Problema | Quantos participantes | Gravidade | O que muda |
 |---|---|---|---|---|---|
-| | | | | | |
+| 1 | Modelagem | O diagrama de exemplo não corresponde ao processo descrito (H1) | 1 (T1) | Alta | Resolvido no MVP pela geração real (US-02); até lá, avisar que é um exemplo |
+| 2 | Modelagem | Responsável = raia não é intuitivo; tentou editar pelo campo "Responsável (raia)" (H2) | 1 (T1) | Média | Rever o campo na US-05 |
+| 3 | Novo com IA › Material de Apoio | Opção de anexar difícil de achar (~40 s) | 1 (T1) | Média | Dar mais destaque ao botão de anexo |
+| 4 | Novo com IA › Estratégia | Dúvida sobre o significado de "Gatilho" (H2) | 1 (T1) | Baixa | Texto de ajuda no campo |
+| 5 | Modelagem | Quer arrastar as caixas para reordenar e teve dificuldade para excluir uma raia | 1 (T1) | Média | Avaliar na história de edição |
+
 
 **O que muda no produto:** *(MoSCoW, histórias e metas do PRD afetadas)*
