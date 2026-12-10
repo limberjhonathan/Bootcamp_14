@@ -6,6 +6,11 @@
 
 **Duração estimada:** 15 minutos
 
+> **Lembretes para a T2** *(aprendidos com a [T1](teste-prototipo.md#t1-assistente-administrativa-escritório-de-contabilidade))*
+> - **Material de Apoio:** se a pessoa não anexar nada por conta própria, peça "Anexe um arquivo qualquer, pode ser uma planilha ou um documento". Sem anexo, a H4 fica sem avaliação, como aconteceu na T1.
+> - **Pergunta final 2 (tempo):** se a resposta for "não documento", pergunte "E se precisasse documentar um processo hoje, quanto tempo acha que levaria? Com que ferramenta?". A T1 não deu um número.
+> - **Registre a data real da sessão** e preencha o status como "realizada" só depois que ela acontecer.
+
 ## 1. Introdução (1 minuto)
 
 "Obrigado por participar. Hoje vamos testar um protótipo de uma ferramenta para documentação e modelagem de processos.

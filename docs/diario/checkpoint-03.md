@@ -64,6 +64,7 @@ Entregar o checkpoint 03 conforme o [README](../../README.md#checkpoints): **tel
 | Apresentar o diagrama como "um exemplo que a IA gerou" | Dizer que foi gerado a partir do texto da pessoa | O exemplo é fixo; fingir o contrário distorceria Q2 |
 | Explicar a simulação ao participante no final | Não contar | Transparência com quem participa |
 | Não versionar as sessões simuladas, só as hipóteses que saíram delas | Registrar as sessões simuladas com um aviso | Perfis e reações eram inventados; mesmo com aviso, poderiam ser lidos como evidência. Decisão tomada pelo POD e pelo agente juntos |
+| Versionar a simulação de preparação da T2, com aviso explícito de que não é sessão ([simulacao-t2-preparacao.md](../produto/simulacao-t2-preparacao.md)) | Não guardar | Decisão do POD. O texto já vinha marcado como simulação, sem data nem nota, e serve só como material de preparação. Não conta como T2 |
 
 ## Resultado do teste *(preencher pelo POD após as sessões)*
 
