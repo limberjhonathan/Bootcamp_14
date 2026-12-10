@@ -30,7 +30,7 @@ Na fase de Inception, faça perguntas quando o contexto for insuficiente. Não i
 - **Critérios de aceite viram testes** no formato Dado/Quando/Então.
 - **Escopo do MVP.** Não implemente nada marcado como fora do MVP no PRD.
 - **Arquitetura.** Não crie serviços, containers ou dependências externas que não estejam no C2 (`/architecture/`). Se for necessário, proponha primeiro um ADR.
-- **Design system.** Use apenas o design system definido em ADR. Não invente estilos.
+- **Design system.** Use apenas o design system do [ADR-0001](docs/adr/0001-design-system-mui.md) (MUI + Emotion, estilos por `sx`, tokens do tema). Não invente estilos nem escreva cores em hexadecimal fora de `src/styles/colors.ts`.
 - **Dependências.** Não adicione bibliotecas sem justificar no PR.
 - **WIP.** No máximo 2 PRs abertos. Não gere trabalho novo enquanto houver PRs aguardando revisão.
 
@@ -50,13 +50,13 @@ Na fase de Inception, faça perguntas quando o contexto for insuficiente. Não i
 
 ## Stack
 
-> O front-end já existe em [sistema-fundamenta-front](https://github.com/limberjhonathan/sistema-fundamenta-front). As escolhas abaixo ainda precisam ser oficializadas em ADRs (design system no checkpoint 03, demais até o checkpoint 04).
+> O front-end já existe em [sistema-fundamenta-front](https://github.com/limberjhonathan/sistema-fundamenta-front). As escolhas abaixo ainda precisam ser oficializadas em ADRs (design system no [ADR-0001](docs/adr/0001-design-system-mui.md), demais até o checkpoint 04).
 
 | Camada | Escolha |
 |---|---|
 | Frontend | Next.js 16 (App Router) + React 19 + TypeScript |
 | Editor BPMN | `bpmn-js` |
-| Design system | MUI (Material UI) + Emotion, sem Tailwind *(ADR no checkpoint 03)* |
+| Design system | MUI (Material UI) + Emotion, sem Tailwind ([ADR-0001](docs/adr/0001-design-system-mui.md), *proposta*) |
 | Estado e dados | Zustand (estado local) + TanStack Query + Axios (API) |
 | Formulários | Formik + Yup |
 | Backend | *a definir* |

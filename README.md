@@ -38,7 +38,7 @@ O Fundamenta é uma plataforma de **gestão de processos (BPM) com inteligência
 
 | | |
 |---|---|
-| **Status** | `checkpoint-02` · Produto ✅ concluído · próximo: protótipo testado com usuários (checkpoint 03) |
+| **Status** | `checkpoint-02` · Produto ✅ concluído · checkpoint 03 (Protótipo) 🟡 em andamento |
 | **URL do MVP** | *a definir (checkpoint 05)* |
 | **Protótipo (front-end)** | [sistema-fundamenta-front](https://github.com/limberjhonathan/sistema-fundamenta-front): Next.js 16, MUI e bpmn-js; beta visual com dados de exemplo |
 | **Hipótese de valor** | [docs/produto/hipotese.md](docs/produto/hipotese.md) |
@@ -169,6 +169,8 @@ O protótipo já mostra a visão completa do produto (14 telas). O MVP constrói
 | [MoSCoW](docs/produto/moscow.md) | Priorização do MVP e ordem de corte |
 | [PRD v1](docs/produto/prd.md) | Visão, público, requisitos, RNFs, critérios de aceite e métricas |
 | [Histórias](docs/specs/historias-mvp.md) | US-01 a US-10, com 36 critérios Dado/Quando/Então |
+| [Teste do protótipo](docs/produto/teste-prototipo.md) | Roteiro, material e registro do teste com usuários (checkpoint 03) |
+| [ADR-0001: design system](docs/adr/0001-design-system-mui.md) | MUI + Emotion, regras de estilo e dívida de cores |
 | [Diário agêntico](docs/diario/) | O que o agente fez, onde errou e onde o POD interveio |
 
 ## Estrutura do repositório
@@ -182,7 +184,7 @@ O protótipo já mostra a visão completa do produto (14 telas). O MVP constrói
 | [`/docs/diario/`](docs/diario/) | Diário agêntico, um arquivo por checkpoint |
 | [`/docs/pitch/`](docs/pitch/) | Material do pitch e roteiro da demo |
 | [`/architecture/`](architecture/) | Modelo LikeC4 (C1 e C2) |
-| [`/prototype/`](prototype/) | Telas do protótipo |
+| [`/prototype/`](prototype/) | Telas HTML do protótipo (exportação estática do front) |
 | [`/evals/`](evals/) | Casos de avaliação da IA e script da taxa de acerto |
 | [`/src/`](src/) | Código do MVP |
 | [`/.github/`](.github/) | CI com testes e eval |
@@ -195,7 +197,7 @@ O protótipo já mostra a visão completa do produto (14 telas). O MVP constrói
 |---|---|---|---|
 | 01 | Times e desafio | POD e papéis, Lean Canvas, hipótese, esqueleto do PRD, AGENTS.md v0 | ✅ Concluído |
 | 02 | Produto | Evidências de discovery, AI Canvas, MoSCoW do MVP, histórias com critérios de aceite, PRD v1 | ✅ Concluído |
-| 03 | Protótipo | Telas testadas com 2 ou mais usuários, ADR do design system, diário #1 | ⚪ |
+| 03 | Protótipo | Telas testadas com 2 ou mais usuários, ADR do design system, diário #1 | 🟡 Em andamento |
 | 04 | Design C1/C2 | C1 e C2 em LikeC4, ADRs, walking skeleton no ar com deploy e CI | ⚪ |
 | 05 | MVP | URL pública, fluxo principal ponta a ponta, testes e eval no CI, rastreabilidade, diário #2 | ⚪ |
 | 06 | Pitch | Pitch ao vivo com demo e material em `/docs/pitch/` | ⚪ |

@@ -187,7 +187,7 @@ E2, E3 e E5 querem **acompanhar em que etapa está cada solicitação** (status,
 
 | Hipótese | Onde aparece no protótipo | Premissa |
 |---|---|---|
-| Descrever em texto é suficiente para gerar o fluxo | *Novo com IA*: etapas Básico → Estratégia → Material → Revisão | P1 |
+| Descrever em texto é suficiente para gerar o fluxo | *Novo com IA*: etapas Básico → Material → Estratégia → Revisão | P1 |
 | Documentos de apoio (POPs, manuais) melhoram a geração | *Novo com IA › Material*: upload de arquivos para a IA ler (adicionado em 16/11) | P1 |
 | O usuário revisa e ajusta, em vez de redesenhar | *Modelagem*: canvas BPMN (`bpmn-js`), paleta, painel de propriedades e alternativas | P2 |
 | Vincular responsáveis e sistemas dá valor ao fluxo | *Modelagem › Painel de propriedades* | P4 |
@@ -203,9 +203,11 @@ A IA ainda não está integrada ao protótipo (dados de exemplo). Por isso, P1 e
 
 ### Plano de teste com o protótipo *(checkpoint 03)*
 
+> Roteiro completo, preparação, consentimento e modelos de registro: [teste-prototipo.md](teste-prototipo.md).
+
 | Tarefa dada ao usuário | O que medir | Premissa |
 |---|---|---|
-| "Crie o processo de reembolso usando o *Novo com IA*" | Tempo, abandono, qualidade da descrição | P1 |
-| "Ajuste o fluxo gerado até ficar correto" | % de elementos mantidos; se tentou refazer do zero | P2 |
+| "Cadastre um processo que você conhece usando o *Novo com IA*" | Tempo, abandono, qualidade da descrição | P1 |
+| "Ajuste o exemplo gerado pela IA como faria na sua empresa" | % de elementos mantidos; se tentou refazer do zero | P2 |
 | "Indique quem faz cada etapa e em qual sistema" | Conclusão sem ajuda | P4 |
 
