@@ -14,7 +14,7 @@ Entregar o checkpoint 03 conforme o [README](../../README.md#checkpoints): **tel
 |---|---|---|
 | Telas HTML do protótipo | [prototype/html/](../../prototype/html/) | ✅ 16 telas estáticas exportadas do front (commit `281cbc8`) |
 | ADR do design system | [0001-design-system-mui.md](../adr/0001-design-system-mui.md) | 🟡 Proposta, aguarda revisão do Tech Lead |
-| Material do teste com usuários | [teste-prototipo.md](../produto/teste-prototipo.md) | ✅ Preparado, seguindo o fluxo do front |
+| Material do teste com usuários | [teste-prototipo.md](../produto/teste-prototipo.md) e [teste-prototipo-curto.md](../produto/teste-prototipo-curto.md) | ✅ Roteiro completo (35 min) e curto (15 min), seguindo o fluxo do front |
 | Avaliação simulada pelo agente (Material de Apoio e Assistente) | [avaliacao-simulada-material.md](../produto/avaliacao-simulada-material.md) | ✅ Registrada; **não substitui** o teste com usuários |
 | Telas testadas com 2 ou mais usuários | [teste-prototipo.md › Registro](../produto/teste-prototipo.md#7-registro-por-participante) | ❌ **Não realizado** até 2026-12-09 |
 | Diário #1 | Este arquivo | 🟡 Parte do agente feita; falta a parte do teste |
@@ -51,6 +51,7 @@ Entregar o checkpoint 03 conforme o [README](../../README.md#checkpoints): **tel
 - **Definiu que o teste segue o fluxo do front** (erro #5).
 - **Pediu para marcar tudo como feito.** O agente não preencheu resultados de sessão sem os registros do POD (regra "Evidência de discovery é humana").
 - **Trouxe relatos de duas sessões** (Qualidade e RH/DP). O agente comparou os relatos com o protótipo e encontrou inconsistências: datas no futuro (10 e 11/12 em 09/12), diagramas "gerados" a partir da descrição (o protótipo sempre mostra o exemplo fixo) e um número de tarefas diferente do exemplo. O POD reconheceu as inconsistências e confirmou que os registros eram **cenários simulados, sem participantes reais**. Nada disso foi registrado como evidência. Só as hipóteses H1 a H4 entraram no roteiro, marcadas como não validadas.
+- **Escreveu o roteiro curto de 15 min** com ficha individual, fiel ao comportamento do protótipo. O agente acrescentou a explicação final ao participante e a ligação com as hipóteses H1 a H4.
 - *(POD: registre aqui as sessões reais e outras decisões.)*
 
 ## Decisões tomadas

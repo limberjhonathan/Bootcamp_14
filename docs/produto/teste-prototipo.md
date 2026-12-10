@@ -9,6 +9,7 @@
 | Etapa | Status |
 |---|---|
 | Roteiro e modelos de registro | ✅ Preparado |
+| Roteiro curto (15 min) com ficha individual | ✅ [teste-prototipo-curto.md](teste-prototipo-curto.md), preparado pelo POD |
 | Sessão com participante T1 | ❌ Não realizada (situação em 2026-12-09) |
 | Sessão com participante T2 | ❌ Não realizada (situação em 2026-12-09) |
 | Síntese e atualização de P1, P2 e P4 no [discovery.md](discovery.md) | ⚪ Depois dos registros |
